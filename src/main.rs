@@ -5,6 +5,6 @@ mod my_app;
 mod my_rendering;
 
 fn main() {
-    let user_app = Rc::new(RefCell::new(my_app::MyApp {}));
+    let user_app = Rc::new(RefCell::new(my_app::MyApp::new()));
     plinth_core::app::start_app(user_app);
 }
